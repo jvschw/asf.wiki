@@ -3,7 +3,7 @@
     1. Files and Config
         1. Stimulus Definitions ([STD](https://github.com/jvschw/asf/wiki/STD))
         1. Trial Definitions ([TRD](https://github.com/jvschw/asf/wiki/TRD))
-        1. Configuration Options (CFG)
+        1. Configuration Options ([CFG](https://github.com/jvschw/asf/wiki/CFG))
         1. Log files
     1. List of Functions
     1. Plugins
