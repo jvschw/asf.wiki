@@ -1,6 +1,8 @@
 # What is asf? #
 asf stands for A Simple Framework for presenting visual, auditory, and tactile stimuli in behavioral experiments. asf simplifies the experimenter’s task of programming such experiments using the Psychophysics Toolbox www.psychtoolbox.org and Matlab. 
-
+<p align="center">
+<img src="https://github.com/jvschw/asf/blob/master/documentation/wiki/asf_scheme.jpg" />
+</p>
 ## asf is a realtime slideshow player ##
 asf can be used as a slideshow player with  precise timing. An experimental trial consists of showing a set of slides, each with its own specified duration, and a time-window within which you check for responses by the participant.
 <p align="center">
