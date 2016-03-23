@@ -9,3 +9,18 @@
     ```git remote add upstream https://github.com/YOURUSERNAME/asf.git```
 * Get most up-to-date version of master repository
     ```git pull upstream master```
+* Make a new branch in order to make changes to eventually be sent to github
+    ```git checkout -b <branch_name>```
+* Make your proposed changes to a file
+* Add the change to the current branch
+    ```git add <fileName>```
+* Commit the added change
+    ```git commit –m “Brief descriptive message of changes”```
+* Send committed branch to github
+    ```git push origin <branch_name>```
+* Go to <YOURUSERNAME>/asf at github, select the appropriate branch name and send a pull request
+* Delete unnecessary branch
+    ```git branch –d <branch_name>```
+
+13. Switch back to master branch, if desired
+git checkout master
