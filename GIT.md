@@ -21,6 +21,5 @@
 * Go to <YOURUSERNAME>/asf at github, select the appropriate branch name and send a pull request
 * Delete unnecessary branch
     ```git branch –d <branch_name>```
-
-13. Switch back to master branch, if desired
-git checkout master
+* Switch back to master branch, if desired
+    ```git checkout master```
