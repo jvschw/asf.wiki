@@ -9,6 +9,7 @@ ASF can be used as a slideshow player with  precise timing. An experimental tria
 ## asf is a realtime slideshow player with drawing capabilities of its own ##
 However, the slideshow aproach is limited. Sometimes an experiment would require too many slides to be prepared. This is not only tedious, but it can also lead to technical problems because fast graphics memory is limited, and having to load too many images can jeopardize all efforts of good timing because the computer has to move images between the graphics memory and standard memory.
 ![https://github.com/jvschw/asf/blob/master/documentation/wiki/180-120.gif](https://github.com/jvschw/asf/blob/master/documentation/wiki/180-120.gif)
+
 An example would be random dot kinematograms. There are simply too many stimuli for preparing everything offline.
 For situations like this, asf allows you to plug-in your own code, which takes care of rendering the stimuli under program-control. The idea is that you still have a simple slideshow going, but that your program adds items to each slide.
 Although this requires programming from the user, you are not left alone. asf comes with a template function, which is easy to enhance for your purposes. The [tutorial section](Tutorials.md) also contains examples for this.
