@@ -5,3 +5,5 @@
         1. Trial Definitions (TRD)
         1. Configuration Options (CFG)
         1. Log files
+    1. List of Functions
+    1. Plugins
