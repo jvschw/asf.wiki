@@ -1,4 +1,4 @@
-1. ([Overview](https://github.com/jvschw/asf/wiki))
+1. [Overview](https://github.com/jvschw/asf/wiki)
 1. Manual
     1. Files and Config
         1. Stimulus Definitions ([STD](https://github.com/jvschw/asf/wiki/STD))
