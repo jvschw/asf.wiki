@@ -18,8 +18,11 @@
 * Set master as the repository from where you want future updates (do this once)
 
     ```git remote add upstream https://github.com/jvschw/asf.git```
+
 * Get most up-to-date version of master repository
+
     ```git pull upstream master```
+
 * In MATLAB, add (with subdirectories) the asf/code/ directory to the MATLAB path
 
 # For the eventual contributor
