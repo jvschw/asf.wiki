@@ -1,5 +1,6 @@
 # For the basic user  
 * Go to https://github.com/jvschw/asf.git and obtain a personal copy of the asf repository by clicking the “Download ZIP” button on right side of screen  
+
 # For the basic github user
 * Sign up for or log in to a github-account on https://github.com
 * Change directory to where you want your git repositories to sit  
@@ -13,6 +14,7 @@
 * Get most up-to-date version of master repository  
     ```git pull upstream master```  
 * In MATLAB, add (with subdirectories) the asf/code/ directory to the MATLAB path  
+
 # For the eventual contributor
 * From https://github.com/jvschw/asf.git obtain copy of repository to personal account by clicking “fork” button on right side of screen  
 
