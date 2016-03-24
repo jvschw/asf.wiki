@@ -4,9 +4,7 @@
 # For the basic github user
 * Sign up for or log in to a github-account on https://github.com
 * Change directory to where you want your git repositories to sit
-
     ```cd <whatever_folder_you_want>```
-
 * Download a master copy of the repository (run the following on the command-line)
 
     ```git clone https://github.com/jvschw/asf.git```
