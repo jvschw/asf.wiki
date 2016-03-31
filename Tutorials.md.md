@@ -50,7 +50,7 @@ ExpInfo = ASF(stdName, trdName, logName, Cfg);
 ASF_timingDiagnosis(ExpInfo); 
 
 %RUN DATA ANALYSIS
-analyzeExampleCentral('exampleCentral’)
+analyzeExampleCentral('exampleCentral')
 ```
 
 #### 1.2 maskedPrimingUpperLowerPresentation ####
