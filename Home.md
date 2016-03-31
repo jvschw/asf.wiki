@@ -12,7 +12,7 @@ asf can be used as a slideshow player with  precise timing. An experimental tria
 <img src="https://github.com/jvschw/asf/blob/master/documentation/wiki/simple_resize.gif" />
 </p>
 ## asf is a realtime slideshow player with drawing capabilities of its own ##
-However, the slideshow aproach is limited. Sometimes an experiment would require too many slides to be prepared, for example in random dot kinematograms (see below). This is not only tedious, but it can also lead to technical problems because fast graphics memory is limited and having to load many images can jeopardize all efforts of good timing because the computer has to move images between the graphics memory and standard memory.
+However, the slideshow aproach is limited. Sometimes an experiment would require too many slides to be prepared, for example in random dot kinematograms (see below). Preparing dedicated bitmaps for each single frame is not only tedious, but it can also lead to technical problems because fast graphics memory is limited and having to load many images can jeopardize all efforts of good timing because the computer has to move images between the graphics memory and standard memory.
 <p align="center">
 <img src="https://github.com/jvschw/asf/blob/master/documentation/wiki/cmot_resize.gif" />
 </p>
