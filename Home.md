@@ -1,6 +1,4 @@
 # asf: a simple framework #
-or
-## asf: alles super fantastich...zum Geburtstag! ##
 asf is a tool for presenting visual, auditory, and tactile stimuli in behavioural experiments under Windows, Linux and OSX. asf simplifies the experimenter’s task of programming such experiments using the Psychophysics Toolbox www.psychtoolbox.org and Matlab.
 Users create a text file with filenames for stimuli (.STD), a textfile with trial definitions (.TRD) concerning which image is shown for how long, and when to collect responses. A configuration structure (Cfg) determines appearance and how asf interfaces with hardware (MRI, TMS, EEG, MEG, tactile and auditory stimulators, eye trackers and response devices). Data for all experiments are stored in a standardised format.
 <p align="center">
